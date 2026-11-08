@@ -62,6 +62,7 @@ tagButtons.forEach(btn => {
             });
         }
         applyFilters();
+        checkAllCardModeButtons();
     });
 });
 
@@ -79,6 +80,9 @@ onCardTagButtons.forEach(btn => {
 onCardModeButtons.forEach(btn => {
     btn.addEventListener('click', () => {
         modeButton.click();
+
+        // if (btn.classList.contains('skip-all'))
+        //     modeButton.click();
     });
 });
 
@@ -124,4 +128,24 @@ function addTag(btn, tag) {
 function removeTag(btn, tag) {
     selectedTags.delete(tag);
     btn.classList.remove('selected');
+}
+
+function checkAllCardModeButtons() {
+    document.querySelectorAll('.tag-filter-card').forEach(card => {
+        const cardTags = [...card.querySelectorAll('.tag-btn-card')].map(btn => btn.getAttribute('data-tag'));
+
+        const matches = [...selectedTags].every(tag =>
+            cardTags.includes(tag)
+        );
+
+        const unionBtn = card.querySelector('.union-btn-card');
+        unionBtn.disabled = !matches
+        // if (!matches) {
+        //     unionBtn.classList.add('skip-all')
+        // }
+        // else
+        // {
+        //     unionBtn.classList.remove('skip-all')
+        // }
+    });
 }

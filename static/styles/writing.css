@@ -1,7 +1,7 @@
 .grid-container {
     position: relative;
     display: grid;
-    grid-template-columns: repeat(1, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
 
     gap: 10px;
 
@@ -12,6 +12,8 @@
     padding: 10px;
     
     border-radius: 5px;
+
+    /* max-width: 900px; */
 }
 
 .title-card {
@@ -20,18 +22,18 @@
     background: #ffffffff;
     border-radius: 5px;
 
-    /* height: 160px; */
+    height: 110px;
     display: flex;
     flex-wrap: wrap;
     align-items: stretch;
     overflow: hidden;
 
-    gap: 5px;
+    gap: 0px;
 }
 
 .thumbnail {
-    width: 150px;
-    height: 122px;
+    width: 120px;
+    height: 90px;
     padding: 10px;
 }
 
@@ -57,7 +59,7 @@
 .title h2 {
     margin: 0;
     padding: 0;
-    font-size: 30px;
+    font-size: 22px;
     line-height: 1.1;
     padding-block: 2px;
 
@@ -88,10 +90,10 @@
 }
 
 .title p {
-    margin: 0 0 8px;
+    margin: 10px 0 8px;
 
     color: var(--text-color, #000000);
-    font-size: 15px;
+    font-size: 14px;
 
     display: -webkit-box;
     -webkit-line-clamp: 2;
@@ -121,12 +123,102 @@
     padding: 0 0 5px 10px;
 }
 
-@media (max-width: 768px) {
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 1080px) {
+    .grid-container {
+        grid-template-columns: repeat(1, minmax(0, 1fr));
+    }
+
+    .title-card {
+        height: 90px;
+    }
+
+    .title {
+        margin-right: 60px;
+    }
+
     .title h2 {
-        font-size: 25px;
+        font-size: 20px;
     }
 
     .title p {
-    margin: 0 0 8px;
+        margin: 5px 0 8px;
+        font-size: 13px;
+    }
+
+    .thumbnail {
+        width: 100px;
+        height: 70px;
+        padding: 10px;
+    }
+
+    .title .date {
+        font-size: 13px;
+    }
 }
+
+@media (max-width: 600px) {
+    .title-card {
+        height: 80px;
+        gap: 5px;
+    }
+
+    .title {
+        margin-right: 50px;
+    }
+
+    .title h2 {
+        font-size: 15px;
+        padding-block: 1px;
+        padding-top: 3px;
+    }
+
+    .title p {
+        margin: 2px 0 8px;
+        font-size: 10px;
+    }
+
+    .thumbnail {
+        width: 60px;
+        height: 60px;
+        padding: 10px 0 0 5px;
+    }
+
+    .thumbnail img {
+        border-radius: 10px;
+    }
+
+    .title .date {
+        font-size: 10px;
+    }
+}
+
+@media (max-width: 540px) {
+    #strip-icon-1 {
+        visibility: hidden;
+    }
+}
+
+@media (max-width: 490px) {
+    #strip-icon-2 {
+        visibility: hidden;
+    }
+}
+
+@media (max-width: 446px) {
+    #strip-icon-1 {
+        visibility: visible;
+    }
+
+    #strip-icon-2 {
+        visibility: visible;
+    }
 }

@@ -1,6 +1,6 @@
 +++
 date = 2024-09-01
-title = "Starting the rewrite with Bevy"
+title = "MM_DD_YY is the Best Format"
 
 [extra]
 subtitle = "Dead at 8"

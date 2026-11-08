@@ -53,15 +53,15 @@ style="
             <img src="{{ image.url }}" alt="{{ article.title }}" class="thumbail-image" decoding="async">
         </div>
         <div class="title">
-            <h2>{{article.title}}</h2>
-            <em>{{article.extra.subtitle}}</em>
+            <h2><a href="{{ article.permalink }}">{{article.title}}</a></h2>
+            <!-- <em>{{article.extra.subtitle}}</em> -->
             <p>{{article.extra.description}}</p>
             <p class="date">
                 {{article.date | date(format="%Y")}} <br>
                 {{article.date | date(format="%m / %d")}}
             </p>
         </div>
-        <div class="tag-filter-card">
+        <!-- <div class="tag-filter-card">
             {% if article.taxonomies["writing-tags"] %}
                 {% for tag in article.taxonomies["writing-tags"] %}
                     <button class="tag-btn-card" data-tag="{{ tag }}">{{ tag }}</button>
@@ -70,7 +70,7 @@ style="
                 <button class="tag-btn-card" data-tag="misc">misc</button>
             {% endif %}
             <button class="union-btn-card"">⋅</button>
-        </div>
+        </div> -->
     </div>
     {% endfor %}
 </div>
