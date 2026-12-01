@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block links %}
+<link rel="stylesheet" href="{{ get_url(path='styles/writing.css') }}">
+{% endblock links %}
+
+{% block title %}OmegaFalcon: Writing{% endblock title %}
+
+{% block content %}
+<h1 class="title">
+    {{page.title}}
+</h1>
+
+{% set parent = get_section(path=page.ancestors | last) %}
+{% set c = parent.extra.colors %}
+
+<style>
+  :root {
+    --bg-1: {{ c.bg_color_1 }};
+    --bg-2: {{ c.bg_color_2 }};
+    --text: {{ c.text_color }};
+    --btn: {{ c.btn_color }};
+    --btn-hover: {{ c.btn_hover }};
+    --btn-shadow: {{ c.btn_shadow }};
+  }
+</style>
+
+{% endblock content %}
