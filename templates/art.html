@@ -12,19 +12,11 @@
     {{section.title}}
 </h1>
 
-<!-- BG IMAGES -->
- <!-- <img src="{{ get_url(path='images/GDLF Landscape.png') | safe }}" class="bg-image" decoding="async"> -->
-
 <!-- TAG FILTERS -->
-<div class="tag-filter">    
-    {% set tags = get_taxonomy(kind="tags") %}
-    {% for tag in tags.items %}
-        <button class="tag-btn" data-tag="{{ tag.name }}">{{ tag.name }}</button>
-    {% endfor %}
-    <button class="tag-btn" data-tag="misc">misc</button>
+{{ <tag_filter type="tags" /> }}
 
-    <button id="union-btn" data-mode="SINGLE">⋅</button>
-</div>
+<!-- DEBUG TEXT -->
+ {{ <debug_text/> }}
 
 <!-- GALLERY -->
 <div class="gallery" id="gallery">
@@ -80,20 +72,6 @@
         </div>
     {% endfor %}
 </div>
-
-<!-- DEBUG TEXT -->
-<span class="debug-text"
-style="
-    position: absolute;
-    top: 10px;
-    right: 15px;
-    color: var(--text-color, #ffffff);
-    font-size: 15px;
-    font-family: monospace;
-    font-weight: bold;">
-    {% set count = section.pages | length %}
-    Total Entries: {{ count }}
-</span>
 
 <!-- OVERLAY -->
 <div class="lightbox-container">

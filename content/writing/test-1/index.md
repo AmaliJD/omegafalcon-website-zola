@@ -21,4 +21,4 @@ B-b-b BITCHES!!!
     op="fill",
     format="jpg"
 ) %}
-<img src="{{ image.url }}" width=400>
+<img src="{{ image.url }}">

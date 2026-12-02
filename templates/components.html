@@ -1,0 +1,33 @@
+{% component img_full(url, description) %}
+<div class="img-full">
+    <img src="{{ url }}">
+    <p>{{ description }}</p>
+</div>
+{% endcomponent img_full %}
+
+{% component tag_filter(type) %}
+<div class="tag-filter">    
+    {% set tags = get_taxonomy(kind=type) %}
+    {% for tag in tags.items %}
+        <button class="tag-btn" data-tag="{{ tag.name }}">{{ tag.name }}</button>
+    {% endfor %}
+    <button class="tag-btn" data-tag="misc">misc</button>
+
+    <button id="union-btn" data-mode="SINGLE">⋅</button>
+</div>
+{% endcomponent tag_filter %}
+
+{% component debug_text(@section) %}
+<span class="debug-text"
+style="
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    color: var(--text-color, #ffffff);
+    font-size: 15px;
+    font-family: monospace;
+    font-weight: bold;">
+    {% set count = section.pages | length %}
+    Total Entries: {{ count }}
+</span>
+{% endcomponent debug_text %}

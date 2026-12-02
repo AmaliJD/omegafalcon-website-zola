@@ -1,4 +1,4 @@
-{% extends "base.html" %}
+{% extends "bare.html" %}
 
 {% block links %}
 <link rel="stylesheet" href="{{ get_url(path='styles/writing.css') }}">
@@ -7,22 +7,26 @@
 {% block title %}OmegaFalcon: Writing{% endblock title %}
 
 {% block content %}
-<h1 class="title">
-    {{page.title}}
-</h1>
-
-{% set parent = get_section(path=page.ancestors | last) %}
-{% set c = parent.extra.colors %}
-
+<!-- COPY SECTION EXTRAS -->
+{% set section = get_section(path="writing/_index.md") %}
 <style>
-  :root {
-    --bg-1: {{ c.bg_color_1 }};
-    --bg-2: {{ c.bg_color_2 }};
-    --text: {{ c.text_color }};
-    --btn: {{ c.btn_color }};
-    --btn-hover: {{ c.btn_hover }};
-    --btn-shadow: {{ c.btn_shadow }};
-  }
+    :root {
+        --bg-color-1: {{ section.extra.colors.bg_color_1 }};
+        --bg-color-2: {{ section.extra.colors.bg_color_2 }};
+        --text-color: {{ section.extra.colors.text_color }};
+        --btn-color: {{ section.extra.colors.btn_color }};
+        --btn-hover: {{ section.extra.colors.btn_hover }};
+        --btn-shadow: {{ section.extra.colors.btn_shadow }};
+    }
 </style>
+
+<h2 class="title">
+    {{page.title}}
+</h2>
+
+<!-- MARKDOWN CONTENT -->
+<div class="content">    
+    {{ page.content | safe }}
+</div>
 
 {% endblock content %}

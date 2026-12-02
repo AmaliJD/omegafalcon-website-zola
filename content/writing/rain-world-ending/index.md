@@ -16,14 +16,7 @@ So, let me get this straight. I get separated from my family in a flood. Journey
 
 Well that fucking sucks.
 
-{% set image_1 = resize_image(
-    path="writing/rain-world-ending/rainworld-img-1.jpg",
-    width=256,
-    height=256,
-    op="fill",
-    format="png"
-) %}
-<img src="{{ image_1.url }}" width=400>
+{{ <img_full url="rainworld-img-1.jpg" description="Some description" /> }}
 
 Look, I loved Rain World. I also hated it — it’s such a fascinating game!
 
@@ -31,14 +24,7 @@ It’s difficult and not fair at all. It will hit you with absolute bullshit and
 
 Well, not exactly. In Rain World, it’s presented more like you escape suffering by “ascending”. You escape the cycle of life and death and ascend to a higher plain of eternal existence leaving the old world behind forever. Finally, you’re at peace…
 
-{% set image_2 = resize_image(
-    path="writing/rain-world-ending/rainworld-img-2.jpg",
-    width=256,
-    height=256,
-    op="fill",
-    format="png"
-) %}
-<img src="{{ image_2.url }}" width=400>
+{{ <img_full url="rainworld-img-2.jpg" description="Some description" /> }}
 
 Except I did NOT feel at peace. When initially told about this potential relief by an in-game character, I was very happy to end the suffering for good. But the experience of entering the void was legitimately terrifying for me. My slugcat swam down into the depths, losing mobility after a while, slowing down… letting the world take him in… **I felt like I was committing suicide irl and I wanted OUT.**
 
@@ -48,14 +34,7 @@ I fought to stay alive but my character had already surrendered. He felt less an
 
 In the end, you ascend and see a bunch of other slugcats who’ve ascended with you. It’s kinda feels like the game’s saying our entire species died and went to heaven.
 
-{% set image_3 = resize_image(
-    path="writing/rain-world-ending/rainworld-img-3.jpg",
-    width=256,
-    height=256,
-    op="fill",
-    format="png"
-) %}
-<img src="{{ image_3.url }}" width=400>
+{{ <img_full url="rainworld-img-3.jpg" description="Some description" /> }}
 
 ---
 
