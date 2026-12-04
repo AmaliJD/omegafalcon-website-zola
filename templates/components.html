@@ -1,4 +1,5 @@
-<!-- HEADER -->
+<!----------------------------------------- HEADER -->
+<!-- GLOBAL LINKS -->
 {% component global_links(@pageType) %}
 <meta charset="UTF-8" name="viewport" content="width=device-width, initial-scale=1.0">
 <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700;900&display=swap" rel="stylesheet">
@@ -24,6 +25,7 @@
 </style>
 {% endcomponent global_links %}
 
+<!-- COPY EXTRAS -->
 {% component copy_extras(@section) %}
 <style>
     :root {
@@ -38,7 +40,8 @@
 </style>
 {% endcomponent copy_extras %}
 
-<!-- IMG -->
+<!----------------------------------------- IMG -->
+<!-- IMG FULL -->
 {% component img_full(url, description) %}
 <figure class="img-full">
     <img src="{{ url }}">
@@ -46,6 +49,7 @@
 </figure>
 {% endcomponent img_full %}
 
+<!-- IMG FIT -->
 {% component img_fit(url, description) %}
 <figure class="img-fit">
     <img src="{{ url }}">
@@ -53,7 +57,34 @@
 </figure>
 {% endcomponent img_fit %}
 
-<!-- COMPONENTS -->
+<!-- IMG CONSTRAINED WIDTH -->
+{% component img_width(url, width, description) %}
+<figure class="img-width">
+    <img src="{{ url }}" style="max-width: {{ width }};">
+    <figcaption>{{ description }}</figcaption>
+</figure>
+{% endcomponent img_width %}
+
+<!-- IMG GRID -->
+{% component img_grid(urls, description, columns, rows, width="100%", height="100%") %}
+<figure class="img-grid">
+<div class="img-grid-container"
+style="grid-template-columns: repeat({{ columns }}, 1fr); grid-template-rows: repeat({{ rows }}, 1fr); max-width: {{ width }};">
+{% for url in urls %}
+<img src="{{ url }}" style="max-height: {{ height }};">
+{% endfor %}
+</div>
+<figcaption>{{ description }}</figcaption>
+</figure>
+{% endcomponent img_grid %}
+
+<!----------------------------------------- COMPONENTS -->
+<!-- LINKS -->
+{% component link(text, url) %}
+<a href={{url}} target="_blank" rel="noopener noreferrer">{{text}}</a>
+{% endcomponent link %}
+
+<!-- TAG FILTER -->
 {% component tag_filter(type) %}
 <div class="tag-filter">    
     {% set tags = get_taxonomy(kind=type) %}
@@ -66,6 +97,7 @@
 </div>
 {% endcomponent tag_filter %}
 
+<!-- DEBUG TEXT -->
 {% component debug_text(@section) %}
 <span class="debug-text"
 style="
@@ -81,6 +113,7 @@ style="
 </span>
 {% endcomponent debug_text %}
 
+<!-- NAV BAR -->
 {% component nav_bar() %}
 <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">
     <span></span>

@@ -9,7 +9,7 @@
     border-radius: 0px;
 }
 
-h1, h2, h3, h4, p {
+h1, h2, h3, h4, h5, p {
     color: color-mix(in srgb, var(--text-color, #000000) 50%, var(--text-color-2, #ffffff));
 }
 
@@ -56,7 +56,7 @@ hr {
     font-family: var(--font-article);
 }
 
-.content p {
+.content p, li {
     font-size: 18px;
     line-height: 1.9;
     color: color-mix(in srgb, var(--text-color, #000000) 85%, var(--text-color-2, #ffffff));
