@@ -1,10 +1,59 @@
+<!-- HEADER -->
+{% component global_links(@pageType) %}
+<meta charset="UTF-8" name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=REM:wght@400;600;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cardo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="{{ get_url(path="images/icon4.png") | safe }}?v=0">
+<link rel="stylesheet" href="{{ get_url(path='styles/style.css') }}">
+<link rel="stylesheet" href="{{ get_url(path='styles/tag-filter.css') }}">
+
+<style>
+    :root {
+        --font-main: "Open Sans", sans-serif;
+        --font-heading: "REM", sans-serif;
+        --font-article: "Cardo", serif;
+
+        {% if pageType.extra.colors %}
+            {% for key, value in pageType.extra.colors %}
+                --{{ key | replace(from="_", to="-") }}: {{ value }};
+            {% endfor %}
+        {% endif %}
+    }
+</style>
+{% endcomponent global_links %}
+
+{% component copy_extras(@section) %}
+<style>
+    :root {
+        --bg-color-1: {{ section.extra.colors.bg_color_1 }};
+        --bg-color-2: {{ section.extra.colors.bg_color_2 }};
+        --text-color: {{ section.extra.colors.text_color }};
+        --text-color-2: {{ section.extra.colors.text_color_2 }};
+        --btn-color: {{ section.extra.colors.btn_color }};
+        --btn-hover: {{ section.extra.colors.btn_hover }};
+        --btn-shadow: {{ section.extra.colors.btn_shadow }};
+    }
+</style>
+{% endcomponent copy_extras %}
+
+<!-- IMG -->
 {% component img_full(url, description) %}
-<div class="img-full">
+<figure class="img-full">
     <img src="{{ url }}">
-    <p>{{ description }}</p>
-</div>
+    <figcaption>{{ description }}</figcaption>
+</figure>
 {% endcomponent img_full %}
 
+{% component img_fit(url, description) %}
+<figure class="img-fit">
+    <img src="{{ url }}">
+    <figcaption>{{ description }}</figcaption>
+</figure>
+{% endcomponent img_fit %}
+
+<!-- COMPONENTS -->
 {% component tag_filter(type) %}
 <div class="tag-filter">    
     {% set tags = get_taxonomy(kind=type) %}
@@ -31,3 +80,18 @@ style="
     Total Entries: {{ count }}
 </span>
 {% endcomponent debug_text %}
+
+{% component nav_bar() %}
+<button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">
+    <span></span>
+    <span></span>
+    <span></span>
+</button>
+<div class="nav-bg"></div>
+<nav class="navbar">
+    <a href="/" class="nav-link">Home</a>
+    <a href="/art/" class="nav-link">Art</a>
+    <a href="/writing/" class="nav-link">Writing</a>
+    <a href="/contact/" class="nav-link">Contact</a>
+</nav>
+{% endcomponent nav_bar %}

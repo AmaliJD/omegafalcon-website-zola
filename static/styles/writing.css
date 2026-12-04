@@ -198,6 +198,9 @@ a:hover {
 
     .title .date {
         font-size: 10px;
+
+        top: 5px;
+        right: 5px;
     }
 }
 
@@ -214,11 +217,31 @@ a:hover {
 }
 
 @media (max-width: 446px) {
+    #strip-icon-3 {
+        visibility: hidden;
+    }
+}
+
+@media (max-width: 410px) {
+    #strip-icon-4 {
+        visibility: hidden;
+    }
+}
+
+@media (max-width: 380px) {
     #strip-icon-1 {
         visibility: visible;
     }
 
     #strip-icon-2 {
+        visibility: visible;
+    }
+
+    #strip-icon-3 {
+        visibility: visible;
+    }
+
+    #strip-icon-4 {
         visibility: visible;
     }
 }

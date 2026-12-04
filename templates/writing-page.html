@@ -1,32 +1,31 @@
 {% extends "bare.html" %}
 
 {% block links %}
-<link rel="stylesheet" href="{{ get_url(path='styles/writing.css') }}">
+<link rel="stylesheet" href="{{ get_url(path='styles/writing-page.css') }}">
 {% endblock links %}
 
 {% block title %}OmegaFalcon: Writing{% endblock title %}
 
 {% block content %}
-<!-- COPY SECTION EXTRAS -->
 {% set section = get_section(path="writing/_index.md") %}
-<style>
-    :root {
-        --bg-color-1: {{ section.extra.colors.bg_color_1 }};
-        --bg-color-2: {{ section.extra.colors.bg_color_2 }};
-        --text-color: {{ section.extra.colors.text_color }};
-        --btn-color: {{ section.extra.colors.btn_color }};
-        --btn-hover: {{ section.extra.colors.btn_hover }};
-        --btn-shadow: {{ section.extra.colors.btn_shadow }};
-    }
-</style>
 
-<h2 class="title">
-    {{page.title}}
-</h2>
+<!-- COPY SECTION EXTRAS -->
+{{ <copy_extras/> }}
 
-<!-- MARKDOWN CONTENT -->
-<div class="content">    
-    {{ page.content | safe }}
+<div class="article-container">
+    <h2 class="title">
+        {{page.title}}
+    </h2>
+
+    <p class="subtitle">{{page.extra.subtitle}}</p>
+    <p class="date">{{page.date | date(format="%b %d, %Y")}}</p>
+    <hr>
+    <br>
+
+    <!-- MARKDOWN CONTENT -->
+    <div class="content">    
+        {{ page.content | safe }}
+    </div>
 </div>
 
 {% endblock content %}

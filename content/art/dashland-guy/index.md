@@ -6,7 +6,7 @@ title = "Dashland Guy"
 tagline = ""
 
 [taxonomies]
-tags = ["dashland"]
+tags = []
 +++
 
 Player character from my scrapped dream-platformer _Dashland_.
