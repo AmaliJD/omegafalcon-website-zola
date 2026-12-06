@@ -1,4 +1,4 @@
-html {
+body::before {
     background: var(--bg-color-1, #ffffff);
 }
 

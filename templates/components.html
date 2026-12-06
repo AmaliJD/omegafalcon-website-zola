@@ -57,13 +57,21 @@
 </figure>
 {% endcomponent img_fit %}
 
-<!-- IMG CONSTRAINED WIDTH -->
-{% component img_width(url, width, aspect="auto", description) %}
+<!-- IMG WIDTH -->
+{% component img_width(url, width="100%", aspect="auto", description) %}
 <figure class="img-width">
     <img src="{{ url }}" style="max-width: {{ width }}; aspect-ratio: {{ aspect }};">
     <figcaption>{{ description }}</figcaption>
 </figure>
 {% endcomponent img_width %}
+
+<!-- VIDEO -->
+{% component video(url, width="100%", aspect="auto", description) %}
+<figure class="video-width">
+    <video src="{{ url }}" controls preload="auto" muted playsinline style="max-width: {{ width }}; aspect-ratio: {{ aspect }};">
+    <figcaption>{{ description }}</figcaption>
+</figure>
+{% endcomponent video %}
 
 <!-- IMG GRID -->
 {% component img_grid(urls, description, columns, rows, width="100%", height="100%", aspect="auto") %}
