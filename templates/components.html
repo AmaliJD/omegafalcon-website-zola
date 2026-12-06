@@ -58,20 +58,20 @@
 {% endcomponent img_fit %}
 
 <!-- IMG CONSTRAINED WIDTH -->
-{% component img_width(url, width, description) %}
+{% component img_width(url, width, aspect="auto", description) %}
 <figure class="img-width">
-    <img src="{{ url }}" style="max-width: {{ width }};">
+    <img src="{{ url }}" style="max-width: {{ width }}; aspect-ratio: {{ aspect }};">
     <figcaption>{{ description }}</figcaption>
 </figure>
 {% endcomponent img_width %}
 
 <!-- IMG GRID -->
-{% component img_grid(urls, description, columns, rows, width="100%", height="100%") %}
+{% component img_grid(urls, description, columns, rows, width="100%", height="100%", aspect="auto") %}
 <figure class="img-grid">
 <div class="img-grid-container"
 style="grid-template-columns: repeat({{ columns }}, 1fr); grid-template-rows: repeat({{ rows }}, 1fr); max-width: {{ width }};">
 {% for url in urls %}
-<img src="{{ url }}" style="max-height: {{ height }};">
+<img src="{{ url }}" style="max-height: {{ height }}; aspect-ratio: {{ aspect }};">
 {% endfor %}
 </div>
 <figcaption>{{ description }}</figcaption>

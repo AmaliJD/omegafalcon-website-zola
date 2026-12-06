@@ -110,8 +110,8 @@
     right: 10px;
     margin: 0;
 
-    color: #526073;
-    font-size: 15px;
+    color: #8292a9;
+    font-size: 12px;
 
     text-align: right;
 }
@@ -161,7 +161,7 @@ a:hover {
     }
 
     .title .date {
-        font-size: 13px;
+        font-size: 12px;
     }
 }
 
@@ -197,10 +197,10 @@ a:hover {
     }
 
     .title .date {
-        font-size: 10px;
+        font-size: 9px;
 
-        top: 5px;
-        right: 5px;
+        top: 7px;
+        right: 7px;
     }
 }
 
