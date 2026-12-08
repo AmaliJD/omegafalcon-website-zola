@@ -210,25 +210,25 @@
     }
 }
 
-@media (max-width: 395px) {
+@media (max-width: 365px) {
     #strip-icon-1 {
         visibility: hidden;
     }
 }
 
-@media (max-width: 355px) {
+@media (max-width: 320px) {
     #strip-icon-2 {
         visibility: hidden;
     }
 }
 
-@media (max-width: 320px) {
+@media (max-width: 280px) {
     #strip-icon-3 {
         visibility: hidden;
     }
 }
 
-@media (max-width: 275px) {
+@media (max-width: 240px) {
     #strip-icon-4 {
         visibility: hidden;
     }

@@ -379,3 +379,13 @@ figcaption {
         transform: translateX(0);
     }
 }
+
+@media (max-width: 446px) {
+    h1 {
+        font-size: 50px;
+    }
+
+    .page-title {
+        margin-top: 55px;
+    }
+}
