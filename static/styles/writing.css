@@ -228,7 +228,7 @@ a:hover {
     }
 }
 
-@media (max-width: 380px) {
+@media (max-width: 352px) {
     #strip-icon-1 {
         visibility: visible;
     }

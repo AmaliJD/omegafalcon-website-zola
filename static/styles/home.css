@@ -1,0 +1,22 @@
+h1 {
+    text-decoration: none;
+}
+
+.home-container {
+    margin: 20px 4%;
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 50px;
+        font-weight: bold;
+    }
+
+    .strip {
+        top: 20px;
+    }
+
+    .strip-icon {
+        top: 10px;
+    }
+}

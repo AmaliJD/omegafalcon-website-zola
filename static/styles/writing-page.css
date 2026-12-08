@@ -75,11 +75,11 @@ hr {
         font-size: 30px;
     }
 
-    .container {
-        margin: 40px 0%;
-    }
-
     .content p {
         font-size: 17px;
+    }
+
+    .article-container {
+        padding: 24px 20px 1px 20px;
     }
 }

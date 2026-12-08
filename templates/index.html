@@ -1,13 +1,20 @@
 {% extends "base.html" %}
 
+{% block links %}
+<link rel="stylesheet" href="{{ get_url(path='styles/home.css') }}">
+{% endblock links %}
+
 {% block title %}OmegaFalcon{% endblock title %}
 
 {% block content %}
-<h1 class="title">
+<h1 class="page-title">
     OmegaFalcon
 </h1>
-<p>a.k.a. Amali</p>
-<p><a href="{{ get_url(path='@/art/_index.md') }}">Art</a></p>
-<p><a href="{{ get_url(path='@/writing/_index.md') }}">Writing</a></p>
-<p><a href="{{ get_url(path='@/contact/_index.md') }}">Contact</a></p>
+
+<strong>(Amali)</strong>
+<div class="home-container">
+    <p><a href="{{ get_url(path='@/art/_index.md') }}">Art</a></p>
+    <p><a href="{{ get_url(path='@/writing/_index.md') }}">Writing</a></p>
+    <p><a href="{{ get_url(path='@/contact/_index.md') }}">Contact</a></p>
+</div>
 {% endblock content %}

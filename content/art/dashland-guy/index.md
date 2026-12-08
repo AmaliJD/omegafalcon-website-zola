@@ -9,4 +9,4 @@ tagline = ""
 tags = []
 +++
 
-Player character from my scrapped dream-platformer _Dashland_.
+Player character from my scrapped platformer _Dashland_.

@@ -204,20 +204,32 @@
     }
 }
 
-@media (max-width: 420px) {
+@media (max-width: 444px) {
+    .gallery {
+        grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    }
+}
+
+@media (max-width: 395px) {
     #strip-icon-1 {
         visibility: hidden;
     }
 }
 
-@media (max-width: 380px) {
+@media (max-width: 355px) {
     #strip-icon-2 {
         visibility: hidden;
     }
 }
 
-@media (max-width: 340px) {
+@media (max-width: 320px) {
     #strip-icon-3 {
+        visibility: hidden;
+    }
+}
+
+@media (max-width: 275px) {
+    #strip-icon-4 {
         visibility: hidden;
     }
 }

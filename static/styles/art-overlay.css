@@ -124,7 +124,11 @@
     line-height: 1.8;
 }
 
-#markdown-content h1, #markdown-content h2, #markdown-content h3, #markdown-content h4 {
+#markdown-content p {
+    line-height: 1.4;
+}
+
+#markdown-content h1, #markdown-content h2, #markdown-content h3, #markdown-content h4, #markdown-content p, #markdown-content strong {
     color: #eee;
 }
 
