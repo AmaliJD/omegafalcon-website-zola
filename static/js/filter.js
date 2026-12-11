@@ -2,7 +2,7 @@ const tagButtons = document.querySelectorAll('.tag-btn');
 const modeButton = document.getElementById('union-btn');
 const onCardTagButtons = document.querySelectorAll('.tag-btn-card');
 const onCardModeButtons = document.querySelectorAll('.union-btn-card');
-const cards = document.querySelectorAll('.photo-card, .title-card');
+const cards = document.querySelectorAll('.photo-card, .title-card, .log-entry');
 
 let selectedTags = new Set();
 let matchMode = 0; // 0 = SINGLE (-), 1 = ANY (+), 2 = ALL (×)
@@ -95,7 +95,8 @@ function applyFilters()
 
         if (selectedTags.size === 0)
         {
-            card.style.display = 'flex'; // Show all if nothing is selected
+            // card.style.display = 'flex'; // Show all if nothing is selected
+            card.classList.remove('hidden');
             return;
         }
 
@@ -111,7 +112,8 @@ function applyFilters()
             isVisible = selectedArray.every(t => photoCardTags.includes(t));
         }
 
-        card.style.display = isVisible ? 'flex' : 'none';
+        // card.style.display = isVisible ? 'flex' : 'none';
+        card.classList.toggle('hidden', !isVisible);
     });
 }
 

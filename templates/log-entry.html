@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="robots" content="noindex, nofollow">
+    <!-- <script>
+        // Redirect the user back to the gallery with the hash
+        // Example: /art/artwork/ -> /art/#artwork/
+        window.location.replace("/art/#{{ page.slug }}");
+    </script> -->
+</head>
+<body>
+    <em>Zola has annoyed me by forcing all .md files to have a rendered page in order for it to be searchable by the section.</em>
+    <br>
+    <br>
+    <div>
+        <strong class="date">
+            {{page.date | date(format="%Y - %m - %d")}}
+        </strong>
+        {{ page.content | safe }}
+    </div>
+</body>
+</html>

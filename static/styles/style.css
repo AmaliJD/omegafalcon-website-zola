@@ -291,6 +291,10 @@ figcaption {
     max-width: 600px;
 }
 
+.hidden {
+    display: none !important;
+}
+
 @media (max-width: 768px) {
     h1 {
         font-size: 60px;

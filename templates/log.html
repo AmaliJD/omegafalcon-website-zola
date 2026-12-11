@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block links %}
+<link rel="stylesheet" href="{{ get_url(path='styles/log.css') }}">
+{% endblock links %}
+
+{% block title %}OmegaFalcon: Log{% endblock title %}
+
+{% block content %}
+<h1 class="page-title">
+    {{section.title}}
+</h1>
+
+<!-- TAG FILTERS -->
+{{ <tag_filter type="log-tags" /> }}
+
+<div class="content">
+    {% for log in section.pages %}
+        <div class="log-entry"
+        data-tags="{% if log.taxonomies["log-tags"] %}{{ log.taxonomies["log-tags"] | join(sep=',') }}{% else %}{{ 'misc' }}{% endif %}">
+            <strong class="date">
+                {{log.date | date(format="%Y - %m - %d")}}
+            </strong>
+            <div class=""page-content">
+                {{ log.content | safe }}
+            </div>
+            <br>
+        </div>
+    {% endfor %}
+</div>
+
+<script src="{{ get_url(path="js/filter.js") | safe }}"></script>
+{% endblock content %}

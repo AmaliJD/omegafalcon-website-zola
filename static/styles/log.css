@@ -1,0 +1,58 @@
+.content {
+    width: 100%;
+    max-width: 768px;
+    /* margin: 0px auto; */
+    padding: 24px 24px 1px 24px;
+    box-sizing: border-box;
+
+    background-color: #ffffffaa;
+    border-radius: 10px;
+
+    align-self: left;
+}
+
+.img-width {
+    display: block;
+    margin: 0 0;
+}
+
+.content img {
+    margin: 0 0;
+}
+
+.content video {
+    margin: 0 0;
+}
+
+.content figcaption {
+    text-align: left;
+    margin-left: 0px;
+}
+
+.content a {
+    font-weight: 700;
+}
+
+@media (max-width: 380px) {
+    #strip-icon-1 {
+        visibility: hidden;
+    }
+}
+
+@media (max-width: 340px) {
+    #strip-icon-2 {
+        visibility: hidden;
+    }
+}
+
+@media (max-width: 300px) {
+    #strip-icon-3 {
+        visibility: hidden;
+    }
+}
+
+@media (max-width: 260px) {
+    #strip-icon-4 {
+        visibility: hidden;
+    }
+}

@@ -3,7 +3,11 @@
 {% block title %}OmegaFalcon: Games{% endblock title %}
 
 {% block content %}
-<h1 class="title">
+<h1 class="page-title">
     {{section.title}}
 </h1>
+
+<!-- TAG FILTERS -->
+{{ <tag_filter type="game-tags" /> }}
+
 {% endblock content %}

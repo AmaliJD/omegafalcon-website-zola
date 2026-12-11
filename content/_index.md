@@ -13,14 +13,6 @@ btn_color = "#fffcfaff"
 +++
 
 #### About:
-programmer, game developer, and phenomenologist
+I am a programmer, game dev, geometry dash creator, and phenomenologist
 
-currently working on
-- This website
-- Onogami GD layout
-- OpenGL study
-
-to do projects
-- XenKeys (microtonal DAW)
-- 2D game engine
-- GD Legends Season 2
+**Currently learning Odin and OpenGL**
