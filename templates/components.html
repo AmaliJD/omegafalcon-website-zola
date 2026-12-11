@@ -137,3 +137,11 @@ style="
     <a href="/contact/" class="nav-link">Contact</a>
 </nav>
 {% endcomponent nav_bar %}
+
+{% component social_link(url, icon, name) %}
+<div class="social-link" id={{icon}}>
+<a href={{url}} target="_blank">
+<img src="https://cdn.simpleicons.org/{{icon}}/white" alt={{icon}}>
+</a>
+</div>
+{% endcomponent social_link %}
