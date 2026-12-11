@@ -11,10 +11,22 @@
     OmegaFalcon
 </h1>
 
-<strong>(Amali)</strong>
+<strong class="aka-name">(Amali)</strong>
 <div class="home-container">
-    <p><a href="{{ get_url(path='@/art/_index.md') }}">Art</a></p>
-    <p><a href="{{ get_url(path='@/writing/_index.md') }}">Writing</a></p>
-    <p><a href="{{ get_url(path='@/contact/_index.md') }}">Contact</a></p>
+    <div class="home-1">
+        <img src="/images/OxygeneFalcon.png">
+        <p>
+            {{ section.content | safe }}
+        </p>
+    </div>
+    <div class="home-2">
+        <div class="main-cards">
+
+        </div>
+        <div class="sub-cards">
+
+        </div>
+    </div>
+    <!-- <p><a href="{{ get_url(path='@/art/_index.md') }}">Art</a></p> -->
 </div>
 {% endblock content %}

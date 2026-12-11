@@ -2,8 +2,34 @@ h1 {
     text-decoration: none;
 }
 
+.page-title {
+    margin: 0px;
+    margin-bottom: -15px;
+}
+
 .home-container {
-    margin: 20px 4%;
+    padding-top: 20px;
+
+    height: 550px;
+    overflow: hidden;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+.home-1 {
+    background-color: #ffffff33;
+}
+
+.home-1 img {
+    display: block;
+    width: auto;
+    height: 400px;
+}
+
+.home-2 {
+    background-color: #ffffff55;
 }
 
 @media (max-width: 768px) {
@@ -18,5 +44,14 @@ h1 {
 
     .strip-icon {
         top: 10px;
+    }
+
+    .page-title {
+        margin: 0px;
+        margin-bottom: -5px;
+    }
+
+    .home-container {
+        grid-template-columns: 1fr;
     }
 }

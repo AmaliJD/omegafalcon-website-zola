@@ -109,7 +109,7 @@ h1, h2, h3, h4, h5 {
 }
 
 p, strong {
-    font-family: var(--font-main);
+    /* font-family: var(--font-main); */
     color: var(--text-color, #ffffff);
     line-height: 1.3;
 }
