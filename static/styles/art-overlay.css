@@ -1,7 +1,3 @@
-.no-scroll {
-    overflow: hidden;
-}
-
 .lightbox-container {
     position: fixed;
     width: 100vw;

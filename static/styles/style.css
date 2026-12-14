@@ -11,6 +11,10 @@ html {
     background-attachment: fixed; */
 }
 
+.no-scroll {
+    overflow: hidden;
+}
+
 .strip {
     position: absolute;
     top: 90px;
