@@ -14,6 +14,8 @@
 <!-- TAG FILTERS -->
 {{ <tag_filter type="log-tags" /> }}
 
+{# <img class="side-image" src="/log/stick-dude.png"/> #}
+
 <div class="content">
     {% for log in section.pages %}
         <div class="log-entry"
@@ -21,7 +23,7 @@
             <strong class="date">
                 {{log.date | date(format="%Y - %m - %d")}}
             </strong>
-            <div class=""page-content">
+            <div class="page-content">
                 {{ log.content | safe }}
             </div>
             <br>

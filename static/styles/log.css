@@ -11,7 +11,16 @@
     align-self: left;
 }
 
+.page-content {
+    margin-left: 15px;
+}
+
 .img-width {
+    display: block;
+    margin: 0 0;
+}
+
+.img-comp {
     display: block;
     margin: 0 0;
 }
@@ -32,6 +41,16 @@
 .content a {
     font-weight: 700;
 }
+
+/* .side-image {
+    position: absolute;
+    top: 200px;
+    left: 1220px;
+    width: 300px;
+    z-index: -1;
+
+    opacity: 20%;
+} */
 
 @media (max-width: 380px) {
     #strip-icon-1 {

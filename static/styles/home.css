@@ -46,7 +46,7 @@ h4 {
 }
 
 .home-2 {
-    background-color: #ffffff11;
+    /* background-color: #ffffff11; */
 
     display: flex;
     flex-direction: column;
@@ -58,23 +58,82 @@ h4 {
 }
 
 .main-cards {
-    background-color: #ffffff55;
-    height: 70%;
+    background-color: #ffffff11;
+    min-height: 0;
+    height: 100%;
 }
 
 .sub-cards {
-    background-color: #ffffff55;
+    /* background-color: #00000011; */
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(50px, 1fr));
-    grid-auto-rows: 1fr;
-    gap: 10px;
+    grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+    grid-template-rows: repeat(1, minmax(0, 1fr));
+    gap: 6.5%;
 
+    min-width: 0;
+    min-height: 40px;
     height: 30%;
-    /* overflow: hidden; */
+    align-items: center;
 }
 
 .social-link {
-    padding: 10px;
+    justify-content: center;
+    align-items: center;
+
+    display: flex;
+
+    max-height: 100%;
+    max-width: 100%;
+
+    height: 100%;
+    width: 100%;
+}
+
+.social-link a {
+    position: relative;
+    
+    height: 100%;
+    width: 100%;
+
+    mask: var(--icon) center / contain no-repeat;
+    -webkit-mask: var(--icon) center / contain no-repeat;
+    background-color: #ffffffcc;
+    transform: rotate(0deg) scale(1);
+    transition: transform 0.3s ease-out,
+                background-color 0.8s ease-out;
+}
+
+a:hover {
+    background-color: #ffffffff;
+    transition: transform 0.1s ease-in,
+                background-color 0.1s ease-in;
+}
+
+#youtube a:hover,
+#itch\.io a:hover,
+#googleplay a:hover {
+    transform: rotate(-5deg) scale(1.2);
+}
+
+#github a:hover,
+#gamejolt a:hover,
+#newgrounds a:hover {
+    transform: rotate(5deg) scale(1.2);
+}
+
+.social-link img {
+    height: 100%;
+    width: 100%;
+}
+
+@media (max-width: 1000px) {
+    .sub-cards {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-rows: repeat(2, minmax(0, 1fr));
+        gap: 6.5%;
+        padding-left: 10%;
+        padding-right: 10%;
+    }
 }
 
 @media (max-width: 768px) {
@@ -110,5 +169,21 @@ h4 {
 
     .home-1 img {
         height: 50vw;
+    }
+
+    .main-cards {
+        min-height: 300px;
+    }
+
+    .sub-cards {
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        grid-template-rows: repeat(1, minmax(0, 1fr));
+        gap: 2%;
+        padding-left: 2%;
+        padding-right: 2%;
+    }
+
+    .social-link {
+        height: 80%;
     }
 }

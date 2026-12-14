@@ -15,4 +15,4 @@ btn_color = "#fffcfaff"
 #### About:
 I am a programmer, game dev, geometry dash creator, and phenomenologist
 
-**Currently learning Odin and OpenGL**
+**Currently learning Odin and OpenGL** (but getting distracted lol)
