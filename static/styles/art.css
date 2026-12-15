@@ -193,6 +193,56 @@
 }
 
 @media (max-width: 837px) {
+    .overlay .artwork-title {
+        font-size: 1.2rem;
+    }
+
+    .overlay .artwork-date {
+        font-size: 0.8rem;
+    }
+}
+
+@media (max-width: 450px) {
+    .overlay .artwork-title {
+        font-size: 1rem;
+    }
+
+    .overlay .artwork-date {
+        font-size: 0.7rem;
+    }
+}
+
+@media (max-width: 412px) {
+    .overlay .artwork-title {
+        font-size: .82rem;
+    }
+
+    .overlay .artwork-date {
+        font-size: 0.65rem;
+    }
+}
+
+@media (max-width: 352px) {
+    .overlay .artwork-title {
+        font-size: 1.2rem;
+    }
+
+    .overlay .artwork-date {
+        font-size: 0.8rem;
+    }
+}
+
+@media (max-width: 300px) {
+    .overlay .artwork-title {
+        font-size: 1rem;
+    }
+
+    .overlay .artwork-date {
+        font-size: 0.7rem;
+    }
+}
+
+@media (max-width: 837px) {
     .gallery {
         grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
     }
