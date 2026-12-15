@@ -46,7 +46,7 @@
             <!-- PHOTO CAROUSEL -->
             <div class="carousel">
                 {% for img_path in main_imgs %}
-                    {% set image = resize_image(path=img_path, width=256, height=256, op="fill", format="png") %}
+                    {% set image = resize_image(path=img_path, width=256, height=256, op="fill", format="webp") %}
                     <img src="{{ image.url }}" alt="{{ artwork.title }}" class="carousel-image" decoding="async">
                 {% endfor %}
             </div>
