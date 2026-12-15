@@ -14,7 +14,9 @@ Nobody really cares to engage with the things I draw other than to acknowledge i
 
 This piece I drew on September 8th 2024. It’s titled - {{ <link url="/art/#im-beautiful" text="**I’m Beautiful**"/> }}
 
-{{ <img_full url="thumbnail/I'm Beautiful.png" description="" />}}
+{% set image_main = resize_image(path="writing/im-beautiful/thumbnail/I'm Beautiful.png", width=800, height=800, op="fill", format="webp") %}
+{{ <img_full url={image_main.url} description="" />}}
+
 
 I drew **I’m Beautiful** believing it would be my final public drawing before I either killed myself or was forced offline. The previous drawings in this series ({{ <link url="/art/#404" text="404"/> }}, {{ <link url="/art/#freed-vessel" text="Freed Vessel"/> }}, {{ <link url="/art/#other-world" text="Other World"/> }}) were reflections of my self-loathing — depictions of my evil, corrupted, disgusting and damned soul. These feelings always exist in maddening conflict against feelings of love, respect, and admiration for who I am.
 
