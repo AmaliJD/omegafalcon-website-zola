@@ -16,7 +16,7 @@ So, let me get this straight. I get separated from my family in a flood. Journey
 
 Well that fucking sucks.
 
-{{ <img_full url="rainworld-img-1.jpg" description="" /> }}
+{{ <img_full url="thumbnail/rainworld-img-1.jpg" description="" /> }}
 
 Look, I loved Rain World.
 
