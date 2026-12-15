@@ -147,3 +147,14 @@ style="
 <!-- <p>{{name}}</p> -->
 </div>
 {% endcomponent social_link %}
+
+<!-- SECTION CARD -->
+{% component page_card(title) %}
+{% set section = get_section(path=title ~ "/_index.md") %}
+{% set count = section.pages | length %}
+{% set date = section.pages[0].date %}
+<div class="page-card" id={{title}} onclick="gotoUrl(event, '{{ title }}/', true)">
+    <h2>{{title | title}}</h2>
+    <p><strong>{{count}} Entries</strong> · Updated: <u>{{ date | date(format="%b %d, %Y")}}</u></p>
+</div>
+{% endcomponent page_card %}

@@ -58,9 +58,164 @@ h4 {
 }
 
 .main-cards {
-    background-color: #ffffff11;
+    /* background-color: #ffffff11; */
     min-height: 0;
     height: 100%;
+}
+
+.page-card {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+    /* background-color: #ffffff11; */
+    height: 28%;
+    margin: 1.5%;
+    border-radius: 60px;
+
+    background-image: url("/images/home-card-art.png");
+    background-size: cover;
+    background-position: center;
+
+    z-index: 1;
+
+    box-shadow: 4px 4px 8px #4e0034aa;
+
+    transition: transform 0.3s, filter 0.3s;
+}
+
+.page-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: #00000000;
+    transition: background 0.2s;
+    pointer-events: none;
+    z-index: -2;
+
+    border-radius: 60px;
+}
+
+.page-card#art:hover::after {
+    background: rgba(255, 49, 149, 0.2);
+}
+
+.page-card#writing:hover::after {
+    background: rgba(49, 221, 255, 0.2);
+}
+
+.page-card#log:hover::after {
+    background: rgba(255, 200, 49, 0.2);
+}
+
+.page-card:hover {
+    transform: scale(1.045);
+}
+
+/* .page-card:hover {
+    filter: brightness(60%);
+} */
+
+.page-card#art {
+    background-image: url("/images/home-card-art.png");
+}
+
+.page-card#writing {
+    background-image: url("/images/home-card-writing.png");
+}
+
+.page-card#log {
+    background-image: url("/images/home-card-log.png");
+}
+
+.page-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        to right,
+        #000000 20%,
+        transparent 80%
+    );
+
+    border-radius: 60px;
+    z-index: -1;
+}
+
+.page-card#art::before {
+    background: linear-gradient(
+        to right,
+        #ff0080 20%,
+        transparent 80%
+    );
+}
+
+.page-card#writing::before {
+    background: linear-gradient(
+        to right,
+        #0088ff 20%,
+        transparent 80%
+    );
+}
+
+.page-card#log::before {
+    background: linear-gradient(
+        to right,
+        #ff8400 20%,
+        transparent 80%
+    );
+}
+
+.page-card h2 {
+    padding: 0;
+    margin: 0;
+
+    margin-left: 30px;
+
+    color: #ffffff;
+}
+
+.page-card p {
+    padding: 0;
+    margin: 0;
+
+    margin-left: 30px;
+    margin-top: -5px;
+
+    font-size: 17px;
+
+    color: #ffffff;
+}
+
+.page-card#art h2, .page-card#art p {
+    text-shadow: 3px 3px 8px #4e003488;
+}
+
+.page-card#writing h2, .page-card#writing p {
+    text-shadow: 3px 3px 8px #00104e88;
+}
+
+.page-card#log h2, .page-card#log p {
+    text-shadow: 3px 3px 8px #621c0088;
+}
+
+.page-card#art p {
+    text-shadow: 2px 1px 2px #4e003488;
+}
+
+.page-card#writing p {
+    text-shadow: 2px 1px 2px #00104e88;
+}
+
+.page-card#log p {
+    text-shadow: 2px 1px 2px #621c0088;
+}
+
+.page-card strong {
+    color: #ffffff;
 }
 
 .sub-cards {
@@ -74,6 +229,9 @@ h4 {
     min-height: 40px;
     height: 30%;
     align-items: center;
+
+    padding-left: 2%;
+    padding-right: 2%;
 }
 
 .social-link {
@@ -146,6 +304,14 @@ a:hover {
         padding-left: 10%;
         padding-right: 10%;
     }
+
+    .page-card h2 {
+        font-size: 45px;
+    }
+
+    .page-card p {
+        font-size: 16px;
+    }
 }
 
 @media (max-width: 768px) {
@@ -191,11 +357,19 @@ a:hover {
         grid-template-columns: repeat(6, minmax(0, 1fr));
         grid-template-rows: repeat(1, minmax(0, 1fr));
         gap: 2%;
-        padding-left: 2%;
-        padding-right: 2%;
+        padding-left: 5%;
+        padding-right: 5%;
     }
 
     .social-link {
         height: 80%;
+    }
+
+    .page-card h2 {
+        font-size: 40px;
+    }
+
+    .page-card p {
+        font-size: 14px;
     }
 }

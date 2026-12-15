@@ -11,6 +11,10 @@
     align-self: left;
 }
 
+.date {
+    margin-left: 0px;
+}
+
 .page-content {
     margin-left: 15px;
 }

@@ -21,7 +21,9 @@
     </div>
     <div class="home-2">
         <div class="main-cards">
-
+            {{ <page_card title="art"/>}}
+            {{ <page_card title="writing"/>}}
+            {{ <page_card title="log"/>}}
         </div>
         <div class="sub-cards">
             {{ <social_link url="https://www.youtube.com/@OmegaFalcon" icon="youtube" name="YouTube"/> }}
@@ -39,5 +41,6 @@
     <!-- <p><a href="{{ get_url(path='@/art/_index.md') }}">Art</a></p> -->
 </div>
 
+<script src="{{ get_url(path="js/utils.js") | safe }}"></script>
 <script src="{{ get_url(path="js/scroll-lock.js") | safe }}"></script>
 {% endblock content %}
