@@ -14,13 +14,15 @@ Nobody really cares to engage with the things I draw other than to acknowledge i
 
 This piece I drew on September 8th 2024. It’s titled - {{ <link url="/art/#im-beautiful" text="**I’m Beautiful**"/> }}
 
-{{ <img_full url="I'm Beautiful.png" description="" />}}
+{{ <img_full url="thumbnail/I'm Beautiful.png" description="" />}}
 
 I drew **I’m Beautiful** believing it would be my final public drawing before I either killed myself or was forced offline. The previous drawings in this series ({{ <link url="/art/#404" text="404"/> }}, {{ <link url="/art/#freed-vessel" text="Freed Vessel"/> }}, {{ <link url="/art/#other-world" text="Other World"/> }}) were reflections of my self-loathing — depictions of my evil, corrupted, disgusting and damned soul. These feelings always exist in maddening conflict against feelings of love, respect, and admiration for who I am.
 
-
+{% set image_1 = resize_image(path="/art/404/404.png", width=256, height=256, op="fill", format="webp") %}
+{% set image_2 = resize_image(path="/art/freed-vessel/Freed Vessel.png", width=256, height=256, op="fill", format="webp") %}
+{% set image_3 = resize_image(path="/art/other-world/Other World (4K).png", width=256, height=256, op="fill", format="webp") %}
 {{ <img_grid
-    urls={["/art/404/404.png", "/art/freed-vessel/Freed Vessel.png", "/art/other-world/Other World (4K).png"]}
+    urls={[image_1.url, image_2.url, image_3.url]}
     description="404, Freed Vessel, Other World"
     columns={3}
     rows={1}/>
