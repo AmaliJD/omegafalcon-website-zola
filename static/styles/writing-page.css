@@ -13,6 +13,10 @@ h1, h2, h3, h4, h5, p {
     color: color-mix(in srgb, var(--text-color, #000000) 50%, var(--text-color-2, #ffffff));
 }
 
+h1 {
+    text-decoration: none;
+}
+
 h3 {
     font-size: 30px;
     font-weight: 700;
