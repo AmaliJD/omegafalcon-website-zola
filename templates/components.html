@@ -158,3 +158,36 @@ style="
     <p><strong>{{count}} Entries</strong> · Updated: <u>{{ date | date(format="%b %d, %Y")}}</u></p>
 </div>
 {% endcomponent page_card %}
+
+{% component social_media_card_writing(@page, @config) %}
+
+{% set_global thumbnail_path = "" %}
+
+{% for asset in page.assets %}
+    {% set normalized_asset = asset | replace(from="\\", to="/") %}
+
+    {% if normalized_asset is matching(pat="thumbnail/.*[.](jpg|jpeg|png|webp)$") %}
+        {% set_global thumbnail_path = normalized_asset %}
+    {% endif %}
+{% endfor %}
+
+{% set thumbnail = resize_image(
+    path=thumbnail_path,
+    width=1200,
+    height=630,
+    op="fill",
+    format="jpg"
+) %}
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="omegafalcon.com">
+<meta property="og:title" content="{{ page.title }}">
+<meta property="og:description" content="{{ page.description }}">
+<meta property="og:url" content="{{ page.permalink }}">
+<meta property="og:image" content="{{ thumbnail.url }}">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ page.title }}">
+<meta name="twitter:description" content="{{ page.description }}">
+<meta name="twitter:image" content="{{ thumbnail.url }}">
+{% endcomponent social_media_card_writing %}
