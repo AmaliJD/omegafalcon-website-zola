@@ -160,11 +160,14 @@ style="
 {% endcomponent page_card %}
 
 {% component social_media_card_writing(@page, @config) %}
-{% set thumbnail_path = "" %}
+
+{% set_global thumbnail_path = "" %}
 
 {% for asset in page.assets %}
-    {% if asset is matching(pat="thumbnail/.*[.](jpg|jpeg|png|webp)$") %}
-        {% set_global thumbnail_path = asset %}
+    {% set normalized_asset = asset | replace(from="\\", to="/") %}
+
+    {% if normalized_asset is matching(pat="thumbnail/.*[.](jpg|jpeg|png|webp)$") %}
+        {% set_global thumbnail_path = normalized_asset %}
     {% endif %}
 {% endfor %}
 
