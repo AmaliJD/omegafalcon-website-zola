@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Source Code</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.13.0/styles/catppuccin-mocha.min.css">
+    <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.13.0/highlight.min.js"></script> -->
+
+    <style>
+        body {
+            background: #1e1e2e;
+            color: #cdd6f4;
+            padding: 2rem;
+            font-family: monospace;
+        }
+
+        pre {
+            white-space: pre-wrap;
+            overflow-x: auto;
+        }
+    </style>
+</head>
+<body>
+    <pre><code id="code" class="language-odin">Loading...</code></pre>
+
+    <script type="module">
+        import hljs from "https://unpkg.com/@highlightjs/cdn-assets@11.13.0/es/highlight.min.js";
+        import odin from "https://unpkg.com/@highlightjs/cdn-assets@11.13.0/es/languages/odin.min.js";
+
+        hljs.registerLanguage("odin", odin);
+
+        const params = new URLSearchParams(window.location.search);
+        const src = params.get("src");
+
+        fetch(src)
+            .then(response => {
+                if (!response.ok) throw new Error("Failed to load source");
+                return response.text();
+            })
+            .then(code => {
+                const element = document.getElementById("code");
+                element.textContent = code;
+                hljs.highlightElement(element);
+            })
+            .catch(error => {
+                console.error(error);
+                document.getElementById("code").textContent = error.message;
+            });
+    </script>
+</body>
+</html>

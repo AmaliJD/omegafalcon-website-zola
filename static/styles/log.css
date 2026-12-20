@@ -40,11 +40,26 @@
 .content figcaption {
     text-align: left;
     margin-left: 0px;
+
+    font-size: 12px;
+    margin-top: 2px;
 }
 
 .content a {
     font-weight: 700;
 }
+
+/* .page-content strong {
+    font-size: 15px;
+}
+
+.page-content p {
+    font-size: 14.5px;
+}
+
+.page-content a {
+    font-size: 14.5px;
+} */
 
 /* .side-image {
     position: absolute;
@@ -77,5 +92,32 @@
 @media (max-width: 260px) {
     #strip-icon-4 {
         visibility: hidden;
+    }
+}
+
+@media (max-width: 768px) {
+    .content {
+        padding: 24px 10px 1px 10px;
+    }
+
+    .page-content strong {
+        font-size: 15px;
+    }
+
+    .page-content p {
+        font-size: 14px;
+    }
+
+    .page-content a {
+        font-size: 14px;
+    }
+
+    .page-content code span {
+        font-size: 10px;
+    }
+
+    .page-content figcaption {
+        font-size: 12px;
+        margin-top: 2px;
     }
 }
