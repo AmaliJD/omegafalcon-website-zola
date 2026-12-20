@@ -299,6 +299,24 @@ figcaption {
     display: none !important;
 }
 
+.code-window {
+    max-height: auto;
+    overflow: auto;
+    border-radius: 10px;
+}
+
+.code-window pre {
+    margin: 0;
+    padding: 10px;
+    white-space: pre;
+    border-radius: 10px;
+
+    display: block;
+    width: max-content;
+    min-width: 100%;
+    box-sizing: border-box;
+}
+
 @media (max-width: 768px) {
     h1 {
         font-size: 60px;

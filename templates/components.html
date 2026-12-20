@@ -197,3 +197,35 @@ style="
 <meta name="twitter:description" content="{{ page.description }}">
 <meta name="twitter:image" content="{{ thumbnail.url }}">
 {% endcomponent social_media_card_writing %}
+
+<!-- CODE VIEWER -->
+{#{% component code_viewer(src, language, text="View source code") %}
+<a href="/code/code-viewer.html?src={{ src | urlencode }}&fragment={{ fragment | urlencode }}" target="_blank" rel="noopener noreferrer">
+    {{ text }}
+</a>
+{% endcomponent code_viewer %}#}
+
+{% component code_viewer(src, language, text="View source code") %}
+<a href="/code/code-viewer.html?src={{ src | urlencode }}" target="_blank" rel="noopener noreferrer">
+    {{ text }}
+</a>
+{% endcomponent code_viewer %}
+
+<!-- CODE WINDOW -->
+{% component code_window(src, language, start=1, end=0, height="auto") %}
+{% set source = load_data(path=src, format="plain") %}
+{% set lines = source | split(pat="\n") %}
+
+{% set code = "" %}
+{% for line in lines %}
+    {% if loop.index >= start and (end == 0 or loop.index <= end) %}
+        {% set_global code = code ~ line ~ "\n" %}
+    {% endif %}
+{% endfor %}
+
+{% set markdown_code = "```" ~ language ~ "\n" ~ code ~ "```" %}
+
+<div class="code-window" style="max-height: {{ height }};">
+{{ markdown_code | markdown | safe }}
+</div>
+{% endcomponent code_window %}
