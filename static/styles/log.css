@@ -11,6 +11,10 @@
     align-self: left;
 }
 
+.log-entry {
+    padding-bottom: 15px;
+}
+
 .date {
     margin-left: 0px;
 }
