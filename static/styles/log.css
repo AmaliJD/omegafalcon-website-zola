@@ -28,6 +28,15 @@
     margin: 0 0;
 }
 
+.img-grid {
+    display: block;
+    margin: 0 0;
+}
+
+.img-grid-container {
+    margin: 0 0;
+}
+
 .img-comp {
     display: block;
     margin: 0 0;
