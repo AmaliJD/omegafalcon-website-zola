@@ -13,11 +13,18 @@ body::before {
 
     justify-content: center;
     align-items: center;
+
+    left: 0;
+    top: 0;
 }
 
 .blank-container div {
     text-align: center;
     padding: 3px;
+}
+
+.contacts {
+    margin: 20px;
 }
 
 @media (max-width: 768px) {
