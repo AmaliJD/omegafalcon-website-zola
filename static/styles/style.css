@@ -284,6 +284,12 @@ blockquote {
     display: block;
 }
 
+.video-width video {
+    width: 100%;
+    margin: 0 auto;
+    display: block;
+}
+
 figcaption {
     flex-shrink: 0;
     text-align: center;

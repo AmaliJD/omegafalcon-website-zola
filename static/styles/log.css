@@ -23,6 +23,11 @@
     margin-left: 15px;
 }
 
+.video-width {
+    display: block;
+    margin: 0 0;
+}
+
 .img-width {
     display: block;
     margin: 0 0;
